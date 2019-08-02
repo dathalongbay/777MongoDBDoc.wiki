@@ -1,2 +1,4 @@
 Tìm kiếm theo 1 field trong collection
 # db.getCollection('products').find({_id:15098})
+Tìm kiếm theo nhiều field trong collection
+# db.getCollection('products').find({retailer_id:211,status:3,total_count:0})
