@@ -6,3 +6,4 @@
 ###  db.getCollection('products').find({retailer_id:211,status:3,total_count:0})
 ### Update lại report
 ### db.getCollection('ProductOrderCrossChecking').find({retailer_id:848}).sort({_id:-1})
+### https://docs.mongodb.com/manual/reference/operator/query/all/
